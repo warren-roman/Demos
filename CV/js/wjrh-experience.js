@@ -558,7 +558,7 @@ var info = {
             "Type": "Technical"
         },
         {
-            "Name": ".NET Technical Lead",
+            "Name": ".NET Technical Leadership",
             "periods": [
                 {
                     "from": { "year": 2022, "month": M_FEB, "day": 1 },
@@ -602,7 +602,7 @@ var info = {
             "Type": "Technical"
         },
         {
-            "Name": "Using Scrum",
+            "Name": "Scrum",
             "periods": [
                 {
                     "from": { "year": 2016, "month": M_OCT, "day": 15 },
@@ -612,7 +612,7 @@ var info = {
             "Type": "Administrative"
         },
         {
-            "Name": "Using Kanban",
+            "Name": "Kanban",
             "periods": [
                 {
                     "from": { "year": 2019, "month": M_AUG, "day": 1 },
